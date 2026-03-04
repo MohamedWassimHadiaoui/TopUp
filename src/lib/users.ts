@@ -85,3 +85,12 @@ export async function getUserById(id: string): Promise<User | undefined> {
     const users = await readUsers();
     return users.find((u) => u.id === id);
 }
+
+export async function updateUserPassword(userId: string, passwordHash: string): Promise<void> {
+    const users = await readUsers();
+    const user = users.find((u) => u.id === userId);
+    if (user) {
+        user.passwordHash = passwordHash;
+        await writeUsers(users);
+    }
+}

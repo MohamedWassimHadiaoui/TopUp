@@ -125,7 +125,16 @@ export default function LoginPage() {
                         </GlowButton>
                     </form>
 
-                    <div className="mt-6 text-center">
+                    <div className="mt-4 text-center">
+                        <Link
+                            href="/forgot-password"
+                            className="text-sm text-muted-foreground hover:text-neon-cyan transition-colors"
+                        >
+                            Mot de passe oublié ?
+                        </Link>
+                    </div>
+
+                    <div className="mt-4 text-center">
                         <p className="text-sm text-muted-foreground">
                             Pas encore de compte ?{' '}
                             <Link
