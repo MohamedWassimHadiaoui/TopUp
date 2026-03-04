@@ -1,0 +1,49 @@
+TOPUP TN — Product Catalog
+===========================
+
+GAMING (22 products)
+--------------------
+1.  Steam Wallet €10        | Region: EU  | 35 TND   | Populaire
+2.  Steam Wallet €20        | Region: EU  | 68 TND   |
+3.  Steam Wallet €50        | Region: EU  | 165 TND  | Meilleure valeur
+4.  PSN Card €10             | Region: FR  | 36 TND   |
+5.  PSN Card €20             | Region: FR  | 70 TND   |
+6.  PSN Card €50             | Region: FR  | 170 TND  | Populaire
+7.  PS Plus — 1 mois         | Region: FR  | 32 TND   |
+8.  PS Plus — 3 mois         | Region: FR  | 80 TND   |
+9.  PS Plus — 12 mois        | Region: FR  | 250 TND  | Meilleure valeur
+10. Razer Gold €10           | Region: EU  | 35 TND   |
+11. Razer Gold €20           | Region: EU  | 68 TND   |
+12. Razer Gold €50           | Region: EU  | 165 TND  | Meilleure valeur
+13. PUBG Mobile 325 UC       |             | 30 TND   | Populaire ★NEW
+14. PUBG Mobile 660 UC       |             | 38 TND   | Top-up
+15. Free Fire 520 Diamants   |             | 30 TND   | Top-up
+16. Free Fire 1080 Diamants  |             | 40 TND   | Meilleure valeur ★NEW
+17. Roblox 800 Robux         |             | 40 TND   | Top-up
+18. Roblox €10 — FR          | Region: FR  | 40 TND   | ★NEW
+19. Google Play €5 — IT      | Region: IT  | 24 TND   | ★NEW
+20. Google Play €15 — FR     | Region: FR  | 60 TND   | Populaire ★NEW
+21. Google Play €25 — FR     | Region: FR  | 85 TND   | Meilleure valeur ★NEW
+
+STREAMING (6 products)
+----------------------
+22. Apple TV+ — 3 mois       |             | 199 TND  | Marge élevée ★NEW
+23. Netflix Top-up €25       | Region: FR  | 90 TND   | Populaire
+24. Netflix Top-up €50       | Region: FR  | 175 TND  |
+25. Spotify Top-up €10       | Region: FR  | 38 TND   |
+26. YouTube Premium — 1 mois |             | 25 TND   |
+27. Shahid VIP — 1 mois      |             | 20 TND   |
+
+TECH (8 products)
+-----------------
+28. ChatGPT Plus — 1 mois          |         | 75 TND   | Populaire ★NEW
+29. VPN Premium — 1 an              |         | 45 TND   |
+30. VPN Premium — 2 ans             |         | 70 TND   | Meilleure valeur
+31. Microsoft 365 — 1 an            |         | 85 TND   | Populaire
+32. Windows 11 Pro — Licence         |         | 60 TND   |
+33. Office 2021 Pro Plus — Licence   |         | 55 TND   |
+34. eSIM Data Pack — 5GB (30 jours)  |         | 25 TND   |
+35. eSIM Data Pack — 10GB (30 jours) |         | 40 TND   | Populaire
+
+===========================
+Total: 35 products (8 new from digital arbitrage research report)

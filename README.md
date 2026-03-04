@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TOPUP TN — Digital Marketplace (Tunisia)
 
-## Getting Started
+A production-ready Next.js website for **TOPUP TN**, a Tunisian digital marketplace selling gaming cards, streaming subscriptions, and tech licenses.
 
-First, run the development server:
+## Tech Stack
+
+- **Framework**: Next.js 16 (App Router) + TypeScript
+- **Styling**: Tailwind CSS v4 + shadcn/ui components
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Backend**: API Routes with JSON file storage
+
+## Quick Start
 
 ```bash
+# 1. Install dependencies
+npm install
+
+# 2. Create your .env.local (or copy the example)
+cp .env.example .env.local
+
+# 3. Edit .env.local with your actual values
+# ADMIN_PASSWORD, WHATSAPP_NUMBER, etc.
+
+# 4. Start dev server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment Variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Variable | Description | Default |
+|---|---|---|
+| `ADMIN_PASSWORD` | Password for /admin panel | `changeme` |
+| `WHATSAPP_NUMBER` | Your WhatsApp number (no +, no spaces) | `21600000000` |
+| `NEXT_PUBLIC_WHATSAPP_NUMBER` | Same number, exposed to client | `21600000000` |
+| `NEXT_PUBLIC_SITE_URL` | Your site URL (for SEO/sitemap) | `http://localhost:3000` |
 
-## Learn More
+## Where to Edit
 
-To learn more about Next.js, take a look at the following resources:
+| What | File |
+|---|---|
+| **Product list** | `src/data/products.ts` |
+| **Payment details** (D17/e-Dinar/bank numbers) | `src/app/checkout/page.tsx` (search `XXXXXXXX`) |
+| **WhatsApp number** | `.env.local` → `NEXT_PUBLIC_WHATSAPP_NUMBER` |
+| **Admin password** | `.env.local` → `ADMIN_PASSWORD` |
+| **Colors/theme** | `src/app/globals.css` |
+| **Site metadata/SEO** | `src/app/layout.tsx` |
+| **Legal text** | `src/app/legal/page.tsx` |
+| **Logo** | `public/brand/topuptn-logo.png` |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Pages
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Route | Description |
+|---|---|
+| `/` | Home page with hero, categories, featured products |
+| `/catalog` | Full catalog with search + category filters |
+| `/gaming` | Gaming category page |
+| `/streaming` | Streaming category page |
+| `/tech` | Tech category page |
+| `/p/[slug]` | Product detail page |
+| `/checkout?sku=...` | Checkout flow (form → payment → confirmation) |
+| `/order/[id]` | Order status tracking |
+| `/admin` | Admin panel (password protected) |
+| `/legal` | Terms & refund policy |
 
-## Deploy on Vercel
+## Deploy
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run build
+npm run start
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+For Vercel: push to GitHub and import. Set env vars in the Vercel dashboard.
+
+> **Note**: Order data is stored in `data/orders.json`. For production with Vercel (serverless), consider replacing with a database (Supabase, PlanetScale, etc.). The code is structured for easy swapping — modify `src/lib/orders.ts`.
+
+## License
+
+Private — © TOPUP TN
