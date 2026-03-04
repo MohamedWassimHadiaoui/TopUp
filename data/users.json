@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "id": "usr_1772656224532_a78z4h",
+    "name": "wassim",
+    "email": "liobrand615@gmail.com",
+    "whatsapp": "29363690",
+    "passwordHash": "$2b$12$/d4v1cJWt.qmqqaBOKnOZuRg0TZHCQ05/MH6swFUrElIPtlQ3VOt.",
+    "role": "admin",
+    "createdAt": "2026-03-04T20:30:24.784Z"
+  }
+]

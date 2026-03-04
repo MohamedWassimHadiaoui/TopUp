@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { createUser, sanitizeUser } from '@/lib/users';
 import { createToken, setAuthCookie } from '@/lib/auth';
 import { checkRateLimit } from '@/lib/rate-limit';
+import { verifyCode } from '@/lib/verification-codes';
 
 export async function POST(req: NextRequest) {
     try {
@@ -16,28 +17,25 @@ export async function POST(req: NextRequest) {
         }
 
         const body = await req.json();
-        const { name, email, password, whatsapp } = body;
+        const { email, code } = body;
 
-        // Validation
-        if (!name || !email || !password || !whatsapp) {
+        if (!email || !code) {
             return NextResponse.json(
-                { error: 'Tous les champs sont obligatoires.' },
+                { error: 'Email et code de vérification obligatoires.' },
                 { status: 400 }
             );
         }
 
-        if (password.length < 6) {
+        // Verify the code and get the stored form data
+        const formData = verifyCode(email, code);
+        if (!formData) {
             return NextResponse.json(
-                { error: 'Le mot de passe doit contenir au moins 6 caractères.' },
+                { error: 'Code invalide ou expiré. Veuillez réessayer.' },
                 { status: 400 }
             );
         }
 
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-            return NextResponse.json({ error: 'Email invalide.' }, { status: 400 });
-        }
-
-        const user = await createUser(name, email, password, whatsapp);
+        const user = await createUser(formData.name, formData.email, formData.password, formData.whatsapp);
         const token = await createToken({ userId: user.id, role: user.role });
         const cookie = setAuthCookie(token);
 
